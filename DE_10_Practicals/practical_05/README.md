@@ -1,0 +1,2 @@
+# 5. Build a Kibana dashboard
+First run Practical 4 to create `data/orders_clean.csv`. Run `python practical_05/index_orders.py` to index records in Elasticsearch. Open Kibana → Stack Management → Data Views → create `orders-*` data view. Then Discover to inspect records. Create a dashboard with: revenue by city (sum of amount), orders by status (count), average amount, and orders over time (date histogram on order_date). Kibana visualises data stored in Elasticsearch.

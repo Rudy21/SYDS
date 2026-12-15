@@ -1,0 +1,2 @@
+# 7. Implement NiFi REST API with Python
+Run NiFi and wait for startup. Run `python practical_07/nifi_rest_client.py`. The script obtains a bearer token, reads the root process group, lists child groups and creates a process group. NiFi REST API uses HTTP methods such as GET/POST/PUT/DELETE; updates commonly require a revision/version. Processor creation payloads are processor- and NiFi-version-specific, so first master authentication and process-group CRUD before automating processor creation.

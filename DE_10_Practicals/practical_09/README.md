@@ -1,0 +1,2 @@
+# 9. Configure ZooKeeper and Kafka
+Start with `docker compose up -d zookeeper kafka`. Check connectivity with `python practical_09/check_kafka.py`. Run `python practical_09/consumer.py` in terminal 1, then `python practical_09/producer.py` in terminal 2. The producer sends JSON order events; the consumer reads them. This practical uses ZooKeeper-based Kafka to match the syllabus; newer Kafka can also use KRaft without ZooKeeper.

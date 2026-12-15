@@ -1,0 +1,2 @@
+# 8. Deploy a data pipeline
+This is a local deployment exercise using Docker Compose + Airflow. The DAG in `dags/03_deploy_pipeline.py` validates the raw CSV, removes duplicates and invalid records, and publishes a final PostgreSQL table. Start services, generate data, trigger DAG `deploy_orders_pipeline`, then verify the table in pgAdmin. A production deployment additionally needs secrets management, tests, monitoring, CI/CD, backups and access controls.
